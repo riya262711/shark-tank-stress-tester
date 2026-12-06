@@ -1,0 +1,5 @@
+crewai>=0.152.0
+crewai-tools
+streamlit
+pypdf
+python-dotenv
